@@ -1,0 +1,196 @@
+/* ============================================================
+   Custom overrides on top of Bootstrap 5
+   ============================================================ */
+
+/* ── Body / background ─────────────────────────────────────── */
+body {
+  background: #817e8d;
+  min-height: 100vh;
+}
+
+/* ── App card ──────────────────────────────────────────────── */
+.app-card {
+  background: #437753;
+  border-radius: 20px;
+  color: #fff;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.28);
+}
+
+/* ── Profile avatar ────────────────────────────────────────── */
+.avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  border: 4px solid #09eb8d;
+  object-fit: cover;
+}
+
+/* ── Welcome text ──────────────────────────────────────────── */
+.welcome-text {
+  color: #000;
+  font-weight: 600;
+}
+
+/* ── Clock ─────────────────────────────────────────────────── */
+.clock-text {
+  font-size: 0.82rem;
+  color: #d4f5e2;
+}
+
+/* ── Custom inputs (override Bootstrap inside green card) ──── */
+.app-card .form-control {
+  background: #f0f0f0;
+  border: none;
+  border-radius: 12px;
+  color: #222;
+}
+.app-card .form-control:focus {
+  background: #fff;
+  box-shadow: 0 0 0 3px #09eb8d;
+  border-color: transparent;
+}
+
+/* ── File upload area ──────────────────────────────────────── */
+.file-upload-label {
+  display: block;
+  cursor: pointer;
+  border: 2px dashed #09eb8d;
+  border-radius: 12px;
+  background: #2e5c3e;
+  color: #d4f5e2;
+  text-align: center;
+  padding: 10px 14px;
+  transition: background 0.2s;
+  font-size: 0.9rem;
+}
+.file-upload-label:hover {
+  background: #1e4a2e;
+}
+.file-upload-label input[type="file"] {
+  display: none;
+}
+
+/* ── Image preview ─────────────────────────────────────────── */
+.img-preview {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid #09eb8d;
+  object-fit: cover;
+}
+
+/* ── Primary action button ─────────────────────────────────── */
+.btn-app {
+  background: #392991;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: background 0.2s, transform 0.1s;
+}
+.btn-app:hover  { background: #4a38b8; color: #fff; }
+.btn-app:active { transform: scale(0.97); }
+
+/* ── Logout button ─────────────────────────────────────────── */
+.btn-logout {
+  background: linear-gradient(135deg, #ff4d4d, #c0392b);
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: opacity 0.2s;
+}
+.btn-logout:hover { opacity: 0.85; color: #fff; }
+
+/* ── Task card ─────────────────────────────────────────────── */
+.task-card {
+  background: #4a4a4a;
+  border-radius: 15px;
+  animation: slideIn 0.2s ease;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.task-text {
+  color: aqua;
+  word-break: break-word;
+}
+
+.task-text.done {
+  text-decoration: line-through;
+  opacity: 0.55;
+}
+
+/* ── Task action buttons ───────────────────────────────────── */
+.task-action-btn {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  padding: 4px 7px;
+  border-radius: 8px;
+  line-height: 1;
+  transition: background 0.15s;
+  color: #fff;
+}
+.task-action-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ── Link colour inside card ───────────────────────────────── */
+.app-card a.link-accent {
+  color: #ffb703;
+  font-weight: bold;
+  text-decoration: none;
+}
+.app-card a.link-accent:hover {
+  text-decoration: underline;
+}
+
+/* ── Empty state ───────────────────────────────────────────── */
+.empty-state {
+  color: #d4f5e2;
+  opacity: 0.8;
+  font-size: 0.95rem;
+}
+
+/* ── Modal card ────────────────────────────────────────────── */
+.modal-content.app-modal {
+  background: #437753;
+  color: #fff;
+  border-radius: 20px;
+  border: none;
+  animation: popIn 0.2s ease;
+}
+
+@keyframes popIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to   { transform: scale(1);   opacity: 1; }
+}
+
+.modal-content.app-modal .modal-header {
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.modal-content.app-modal .modal-footer {
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+/* ── Badge for task status ─────────────────────────────────── */
+.badge-pending {
+  background: #f0ad4e;
+  color: #000;
+  font-size: 0.7rem;
+}
+.badge-done {
+  background: #09eb8d;
+  color: #000;
+  font-size: 0.7rem;
+}
+
+/* ── Toast (success notification) ─────────────────────────── */
+.toast-container {
+  z-index: 1100;
+}
